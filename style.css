@@ -48,7 +48,23 @@ footer {
     text-align:center;
     margin: 10px auto;
 }
+.header-2 {
+    background-color:#76ba83;
+    width:100%;
+    max-width:500px;
+    height:50px;
+    text-align:center;
+    margin: 10px auto;
+}
 .welcome {
+    background-color:#76ba83;
+    width:100%;
+    max-width:500px;
+    height:50px;
+    text-align: center;
+    margin: 10px auto;
+}
+.Learning {
     background-color:#76ba83;
     width:100%;
     max-width:500px;
@@ -77,6 +93,12 @@ footer {
     margin: 10px auto;
     font-size: 22px;
     text-align: left;
+}
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
 }
 a:link {
     color:#366940;
@@ -123,7 +145,27 @@ a:active {
     flex-shrink: 1;
     text-align: center;
 }
-
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+        margin: 10px auto;
+        font-family: inherit;
+        font-size: 21px;
+        font-weight: bold;
+        background-color: #76ba83;
+        border: 3px solid black;
+        padding: 6px 16px;
+    }
+    .nav-list {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    .nav-list.show {
+        display: flex;
+    }
+}
 /* =============================================================================
 PROJECTS Page Specifics
 ============================================================================ */
@@ -160,16 +202,16 @@ PROJECTS Page Specifics
 ABOUT Page Specifics
 ============================================================================ */
 
-.contact-info {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
 .skills {
+    width: 100%;
+    max-width: 500px;
+    margin: 15px auto;
+    text-align: center;
+}
+.skills ul {
     list-style: none;
     padding: 0;
-    margin: 0;
-    text-align: center;
+    margin: 10px 0;
 }
 .hobbies {
     display: flex;
@@ -192,17 +234,68 @@ ABOUT Page Specifics
     border-color: black;
     border-width: 1px;
 }
-.contact-form {
+
+
+#contact-form {
+    width: calc(100% - 20px);
+    max-width: 500px;
+    margin: 15px auto;
+    padding: 20px;
+    border: 5px solid black;
     display: flex;
     flex-direction: column;
-    margin-bottom: auto;
+    gap: 14px;
+    text-align: left;
+}
+#contact-form fieldset {
+    border: 3px solid black;
+    padding: 15px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+#contact-form legend {
+    font-size: 18px;
+    font-weight: bold;
+    padding:0 6px;
+}
+.contact-info h3, .skills h4, .messages-container h3 {
+    background-color: #76ba83;
+    padding: 8px;
+    margin: 15px auto 10px;
+    width: 100%;
+    max-width: 350px;
+    font-size: 20px;
     text-align: center;
 }
-input:focus,
-textarea:focus,
-button:focus {
-    outline: 3px solid #2b59c3;
-    outline-offset: 2px;
+.contact-info {
+    width: 100%;
+    max-width: 500px;
+    margin: 15px auto;
+    text-align: center;
+}
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+#contact-form label {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    font-family: Baskerville, 'Times New Roman', serif;
+    font-size: 16px;
+    background-color: #fbfedb;
+    border: 3px solid black;
+    color: black;
 }
 .error-message {
     color: #b00020;
@@ -211,6 +304,32 @@ button:focus {
     margin-top: 0.35rem;
     min-height: 1.2em;
 }
+#contact-form input.input-error,
+#contact-form textarea.input-error {
+    background-color: #ffd6d6;
+    border-color: #b00020;
+}
+#contact-form button[type="submit"] {
+    align-self: center;
+    margin-top: 6px;
+    padding: 8px 20px;
+    font-family: baskerville, 'Times New Roman', serif;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #fbfedb;
+    border: 3px solid black;
+    cursor: pointer;
+}
+#contact-form button[type="submit"]:hover {
+    background-color: #a4e4b0;
+    color: black;
+}
+.status-message {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 0;
+}
 .sr-only {
     position: absolute;
     width: 1px;
@@ -218,6 +337,45 @@ button:focus {
     overflow: hidden;
     clip: rect(0, 0, 0, 0);
 }
+
+.messages-container {
+    width: calc (100%- 20px);
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: center;
+}
+.submitted-messages {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.submitted-messages li {
+    background-color: #76ba83;
+    padding: 15px;
+    text-align: left;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.remove-message-btn {
+    align-self: flex-end;
+    padding: 4px 12px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #fbfedb;
+    color: black;
+    border: 3px solid black;
+    cursor: pointer;
+}
+.remove-message-btn:hover {
+    background-color: #ffd6d6;
+}
+
 @media (min-width: 768px) {
     body {
         width: auto;
