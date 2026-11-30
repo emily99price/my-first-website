@@ -8,10 +8,13 @@
 </head>
 <body>
     <header>
-        <h1>Emily Price</h1>
+        <div class="header-1">
+          <h1>Emily Price</h1>
+        </div>
     </header>
     <nav>
-        <ul class="nav-list">
+        <button class="menu-toggle" aria-controls="nav-list" aria-expanded="false" aria-label="Toggle navigation">Menu</button> 
+        <ul id="nav-list" class="nav-list">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
@@ -19,21 +22,36 @@
     </nav>
     <main>
         <section>
-            <h2>About Me</h2>
-            <h3>Contact Info</h3>
-                <ul class="contact-info">
+            <div class="header-2">
+              <h2>About Me</h2>
+            </div>
+
+            <div class="contact-info">
+                <h3>Contact Info</h3>
+                <ul>
                     <li>emily99price@gmail.com</li>
                     <li>(850)704-8919</li>
                 </ul>
-            <h4>My Skills</h4>
-                <ul class="skills">
+            </div>
+
+            <div class="skills">
+                <h4>My Skills</h4>
+                <ul>
                     <li>Placeholder</li>
                     <li>Placeholder</li>
                     <li>Placeholder</li>
                 </ul>
+            </div>
         </section>
     </main>
+      <div class="messages-container">
+                <h3>Submitted Messages</h3>
+                <ul id="submitted-messages" class="submitted-messages"></ul>
+      </div>
         <section aria-labelledby="contact-heading">
+            <div class="header-2">
+              <h2>Contact Me</h2>
+            </div>
             <h2 id="contact-heading">Send a Message</h2>
             <p>Fields marked with <span aria-hidden="true">*</span><span class="sr-only">an asterisk</span> are required.</p>
             <form id="contact-form" action="#" method="post" novalidate>
@@ -64,5 +82,6 @@
     <footer>
         <p>&copy; 2026 Emily Price</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
