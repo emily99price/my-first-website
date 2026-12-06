@@ -8,34 +8,56 @@
 </head>
 <body>
     <header>
-        <h1>Emily Price</h1>
+        <div class="header-1">
+          <h1>Emily Price</h1>
+        </div>
     </header>
     <nav>
-        <ul class="nav-list">
-         <li><a href="index.html">Home</a></li>
-         <li><a href="about.html">About</a></li>
-         <li><a href="projects.html">Projects</a></li>
+        <button class="menu-toggle" aria-controls="nav-list" aria-expanded="false" aria-label="Toggle navigation">Menu</button> 
+        <ul id="nav-list" class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
         </ul>
     </nav>
     <main>
         <section>
             <h2>My Projects</h2>
             <div class="portfolio-name-description">
-            <h3>Portfolio Name Placeholder</h3>
-               <p>Placeholder description for portfolio. This will have more information once I decide what actually goes here.</p>
+            <h3>Personal Projects</h3>
+               <p>These are some of the personal projects I've worked on, mainly regarding my art. I'll be adding an additional portfolio in the future to showcase my professional projects as well while I develop my skills. Stay tuned for those!</p>
             </div> 
             <div class="portfolio-grid">
                 <div class="portfolio-card-1">
-                    <h4>Project Title</h4>
-                    <p>Placeholder description for project.</p>
+                    <h4>AP Art Portfolio</h4>
+              <div id="AP-Art-Portfolio">
+                <ul class="portfolio-list">
+                    <li>
+                        <a href="owl.jpg">
+                            <img src="owl.jpg" alt="A black and white pen drawing of an owl gripping a branch with its wings spread." width="300">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="koi.jpg">
+                            <img src="koi.jpg" alt="A black and white pen drawing of a koi fish, designed to fit the brief of a thigh tattoo." width="300">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="evan.jpg">
+                            <img src="evan.jpg" alt="A grayscale charcoal drawing of someone in a hoodie from the side, with their face not visible." width="300">
+                        </a>
+                    </li>
+                </ul>
+            </div>
+                    <p>These are some of the pieces I designed and submitted for my AP Art portfolio. The mediums vary, but mostly centered around Micron Pens and charcoal on bristol board.</p>
                 </div>
                 <div class="portfolio-card-2">
-                    <h4>Project Title</h4>
-                    <p>Placeholder description for project.</p>
+                    <h4>Photography Portfolio</h4>
+                    <p>This is some of my photography work I've done, which was for my second year in AP Art.</p>
                 </div>
                 <div class="portfolio-card-3">
-                    <h4>Project Title</h4>
-                    <p>Placeholder description for project.</p>
+                    <h4>Web Development Project</h4>
+                    <p>This is a simple static website I created to showcase my portfolio and projects, and you're already looking at it!</p>
                 </div>
             </div>
         </section>
@@ -43,5 +65,6 @@
     <footer>
         <p>&copy;2026 Emily Price</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
