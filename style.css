@@ -173,17 +173,7 @@ PROJECTS Page Specifics
     display:grid;
     grid-template-columns: 1fr;
     gap: 16px;
-}
-    @media (min-width: 1200px) {
-        .portfolio-grid {
-            grid-template-columns: 1fr 1fr;
-        }
-    }   
-    @media (min-width: 768px) {
-        .portfolio-grid {
-            grid-template-columns: 1fr 1fr;
-        }
-    }   
+} 
 .portfolio-card-1, .portfolio-card-2, .portfolio-card-3 {
     background-color: #76ba83;
     border: 5px solid black;
@@ -196,7 +186,46 @@ PROJECTS Page Specifics
 .portfolio-name-description p {
     font-size: 18px;
 }
+.portfolio-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+.portfolio-list li {
+   margin: 0;
+}
+.portfolio-list a {
+    display: block;
+    background-color: #fbfedb;
+    text-decoration: none;
+    border: 3px solid black;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.portfolio-list a:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0 black;
+}
+.portfolio-list img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    display: block;
+}
 
+
+    @media (min-width: 1200px) {
+        .portfolio-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+    }   
+    @media (min-width: 768px) {
+        .portfolio-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+    }  
    
 /* =============================================================================
 ABOUT Page Specifics
