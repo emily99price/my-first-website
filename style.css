@@ -298,7 +298,19 @@ ABOUT Page Specifics
 .skills ul {
     list-style: none;
     padding: 0;
-    margin: 10px 0;
+    margin: 12px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+
+}
+.skills li {
+    background-color: #76ba83;
+    border: 3px solid black;
+    padding: 6px 14px;
+    font-size: 18px;
+    font-weight: bold;
 }
 .hobbies {
     display: flex;
@@ -306,7 +318,6 @@ ABOUT Page Specifics
     justify-content: center;
     align-items: center;
     gap: 1rem;
-
     margin: 10px auto;
     padding: 0;
     list-style: none;
@@ -328,6 +339,7 @@ ABOUT Page Specifics
     max-width: 500px;
     margin: 15px auto;
     padding: 20px;
+    background-color: #76ba83;
     border: 5px solid black;
     display: flex;
     flex-direction: column;
