@@ -289,6 +289,11 @@ PROJECTS Page Specifics
 ABOUT Page Specifics
 ============================================================================ */
 
+.contact-skills-row {
+width: 100%;
+max-width: 900px;
+margin: 15px auto;
+}
 .skills {
     width: 100%;
     max-width: 500px;
