@@ -137,7 +137,7 @@ const lightboxCaption = document.getElementById('lightbox-caption');
 const closeLightboxButton = document.getElementById('close-lightbox');
 
 if (lightbox) {
-    document.querySelectorAll('.portfolio-list- a').forEach(link => {
+    document.querySelectorAll('.portfolio-list a').forEach(link => {
         link.addEventListener('click', (event) => {
             event.preventDefault();
             const img = link.querySelector('img');
@@ -150,9 +150,9 @@ if (lightbox) {
     closeLightboxButton.addEventListener('click', () => {
         lightbox.close();
     });
-}
-lightbox.addEventListener('click', (event) => {
+    lightbox.addEventListener('click', (event) => {
     if (event.target === lightbox) {
         lightbox.close();
     }
 });
+}
