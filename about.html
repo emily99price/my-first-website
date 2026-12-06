@@ -63,21 +63,26 @@
                     <legend>Your Contact Information</legend>
                     <div class="Contact-Info">
                         <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
-                        <input type="text" id="full-name" name="full-name" required aria-required="true" aria-describedby="name-error">
+                        <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required aria-required="true" aria-describedby="name-error">
                         <span class="error-message" id="name-error" role="alert"></span>
                     </div>
 
                     <div class="Contact-Info">
                         <label for="email">Email Address <span aria-hidden="true">*</span></label>
-                        <input type="email" id="email" name="email" required aria-required="true" aria-describedby="email-error">
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required aria-required="true" aria-describedby="email-error">
                         <span class="error-message" id="email-error" role="alert"></span>
+                    </div>
+
+                    <div class="Contact-Info">
+                        <label for="display-name">Display Name (Optional)</label>
+                        <input type="text" id="display-name" name="display-name" placeholder="Leave blank to use Full Name">
                     </div>
                 </fieldset>
                 <fieldset>
                     <legend>Your Message</legend>
                     <div class="Contact-Info">
                         <label for="message">Message <span aria-hidden="true">*</span></label>
-                        <textarea id="message" name="message" rows="5" required aria-required="true" aria-describedby="message-error"></textarea>
+                        <textarea id="message" name="message" placeholder="Enter your message here" rows="5" required aria-required="true" aria-describedby="message-error"></textarea>
                         <span class="error-message" id="message-error" role="alert"></span>
                     </div>
                 </fieldset>

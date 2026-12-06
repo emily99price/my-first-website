@@ -102,9 +102,12 @@ if (contactForm) {
             return;
         }
 
+        const fullNameInput = document.querySelector('#full-name').value.trim();
+        const displayNameInput = document.querySelector('#display-name').value.trim();
+
         const newMessage = {
             id: Date.now(),
-            name: document.querySelector('#full-name').value.trim(),
+            name: displayNameInput || fullNameInput,
             message: document.querySelector('#message').value.trim()
         };
 
@@ -151,8 +154,8 @@ if (lightbox) {
         lightbox.close();
     });
     lightbox.addEventListener('click', (event) => {
-    if (event.target === lightbox) {
-        lightbox.close();
-    }
-});
+        if (event.target === lightbox) {
+            lightbox.close();
+        }
+    });
 }
