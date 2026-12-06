@@ -169,12 +169,21 @@ a:active {
 /* =============================================================================
 PROJECTS Page Specifics
 ============================================================================ */
+.h2 {
+    background-color: #76ba83;
+    width: 100%;
+    max-width: 500px;
+    height: 50px;
+    text-align: center;
+    margin: 10px auto;
+}
 .portfolio-grid {
-    display:grid;
-    grid-template-columns: 1fr;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
-    align-items: start;
-    max-width: 1100px;
+    align-items: flex-start;
+    max-width: 1300px;
     margin: 20px auto;
 } 
 .portfolio-card-1, .portfolio-card-2, .portfolio-card-3 {
@@ -182,6 +191,8 @@ PROJECTS Page Specifics
     border: 5px solid black;
     padding: 18px;
     text-align: center;
+    flex: 1 1 340px;
+    max-width: 420px;
 }
 .portfolio-card-1 h4, .portfolio-card-2 h4, .portfolio-card-3 h4 {
     margin-top: 0;
@@ -193,6 +204,9 @@ PROJECTS Page Specifics
 }
 .portfolio-name-description p {
     font-size: 18px;
+    max-width: 750px;
+    margin: 0 auto 24px;
+    padding: 0 15px;
 }
 .portfolio-list {
     list-style: none;
@@ -266,18 +280,11 @@ PROJECTS Page Specifics
     max-width: 60ch;
 }
 
-
-    @media (min-width: 1200px) {
-        .portfolio-grid {
-            grid-template-columns: 1fr 1fr;
-        }
-    }   
-    @media (min-width: 768px) {
-        .portfolio-grid {
-            grid-template-columns: 1fr 1fr;
-        }
-    }  
-   
+@media (min-width: 768px) {
+    .portfolio-card-1, .portfolio-card-2, .portfolio-card-3 {
+        flex: 0 1 calc((100% - 20px) / 3);
+    }
+}
 /* =============================================================================
 ABOUT Page Specifics
 ============================================================================ */
