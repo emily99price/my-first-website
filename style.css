@@ -145,6 +145,26 @@ a:active {
     flex-shrink: 1;
     text-align: center;
 }
+.hobbies {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin: 10px auto;
+    padding: 0;
+    list-style: none;
+    width: 100%;
+    max-width: 500px;
+}
+.hobbies li {
+    flex-grow: 0;
+    flex-shrink: 1;
+    text-align: center;
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+}
 @media (max-width: 768px) {
     .menu-toggle {
         display: block;
@@ -152,9 +172,15 @@ a:active {
         font-family: inherit;
         font-size: 21px;
         font-weight: bold;
+        color: black;
         background-color: #76ba83;
         border: 3px solid black;
         padding: 6px 16px;
+        -webkit-tap-highlight-color: transparent;
+    }
+    .menu-toggle:hover, .menu-toggle:focus {
+        background-color: #a4e4b0;
+        color: black;
     }
     .nav-list {
         display: none;
@@ -294,11 +320,37 @@ width: 100%;
 max-width: 900px;
 margin: 15px auto;
 }
-.skills {
-    width: 100%;
+.contact-info, .skills {
+    width: calc(100% - 30px);
     max-width: 500px;
-    margin: 15px auto;
+    margin: 25px auto;
+    padding: 16px;
+    border: 4px solid black;
+    background-color: #fbfedb;
     text-align: center;
+}
+.contact-info h3, .skills h4 {
+background-color: #76ba83;
+padding: 8px;
+margin: 0 auto 10px;
+width: 100%;
+font-size: 20px;
+}
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.contact-info li {
+    background-color: #76ba83;
+    border: 3px solid black;
+    padding: 6px 14px;
+    font-size: 18px;
+    font-weight: bold;
 }
 .skills ul {
     list-style: none;
@@ -317,28 +369,22 @@ margin: 15px auto;
     font-size: 18px;
     font-weight: bold;
 }
-.hobbies {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 1rem;
-    margin: 10px auto;
-    padding: 0;
-    list-style: none;
+section[aria-labelledby="contact-form"] {
     width: 100%;
-    max-width: 500px;
-}
-.hobbies li {
-    flex-grow: 0;
-    flex-shrink: 1;
     text-align: center;
-    border-style: solid;
-    border-color: black;
-    border-width: 1px;
+    padding: 0 10px;
 }
-
-
+#contact-heading {
+    text-align: center;
+    font-size: clamp(22px, 6vw, 32px);
+    margin: 15px auto 8px;
+}
+section[aria-labelledby="contact-heading"] > p {
+    text-align: center;
+    font-size: 18px;
+    max-width: 500px;
+    margin: 0 auto 15px;
+}
 #contact-form {
     width: calc(100% - 20px);
     max-width: 500px;
@@ -352,6 +398,7 @@ margin: 15px auto;
     text-align: left;
 }
 #contact-form fieldset {
+    background-color: #fbfedb;
     border: 3px solid black;
     padding: 15px;
     margin: 0;
@@ -360,9 +407,11 @@ margin: 15px auto;
     gap: 12px;
 }
 #contact-form legend {
+    background-color: #fbfedb;
     font-size: 18px;
     font-weight: bold;
-    padding:0 6px;
+    padding:2px 8px;
+    border: 2px solid black;
 }
 .contact-info h3, .skills h4, .messages-container h3 {
     background-color: #76ba83;
@@ -373,24 +422,28 @@ margin: 15px auto;
     font-size: 20px;
     text-align: center;
 }
-.contact-info {
-    width: 100%;
+.messages-container {
+    width: calc(100% - 30px);
     max-width: 500px;
-    margin: 15px auto;
+    margin: 25px auto;
+    padding: 16px;
+    border: 4px solid black;
+    background-color: #fbfedb;
     text-align: center;
 }
-.contact-info ul {
-    list-style: none;
-    padding: 0;
-    margin: 10px 0;
-}
+.messages-container h3 {
+    background-color: #76ba83;
+    padding: 8px;
+    margin: 0 auto 16px;
+    width: 100%;
+    max-width: 350px;
+    font-size: 20px;
+}   
 #contact-form label {
     font-size: 18px;
     font-weight: bold;
     margin-bottom: 4px;
 }
-
-
 #contact-form input,
 #contact-form textarea {
     width: 100%;
@@ -486,5 +539,17 @@ margin: 15px auto;
         padding: 5px 15px;
         font-size: 24px;
         text-align: center;
+    }
+    .contact-skills-row {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 32px;
+        padding: 0 15px;
+    }
+    .contact-skills-row .contact-info, .contact-skills-row .skills {
+        flex: 1;
+        max-width: 420px;
+        margin: 0;
     }
 }
