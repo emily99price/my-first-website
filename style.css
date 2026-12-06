@@ -223,7 +223,7 @@ PROJECTS Page Specifics
     text-align: center;
     box-shadow: 6px 6px 0 black;
 }
-.lightbox:backdrop {
+.lightbox::backdrop {
     background-color: rgba(0, 0, 0, 0.8);
 }
 .lightbox img {
@@ -233,7 +233,7 @@ PROJECTS Page Specifics
     display:block;
     margin: 0 auto;
 }
-.lightbox-close {
+.close-lightbox {
     display: block;
     margin-left: 0;
     margin-right: auto;
@@ -247,7 +247,7 @@ PROJECTS Page Specifics
     padding: 4px 10px;
     cursor: pointer;
 }
-.lightbox-close:hover {
+.close-lightbox:hover {
     background-color: #a4e4b0;
 }
 #lightbox-caption {
