@@ -128,3 +128,31 @@ if (contactForm) {
         });
     });
 }
+
+// ===========Lightbox functionality for project page!=========================
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightbox-image');
+const lightboxCaption = document.getElementById('lightbox-caption');
+const closeLightboxButton = document.getElementById('close-lightbox');
+
+if (lightbox) {
+    document.querySelectorAll('.portfolio-list- a').forEach(link => {
+        link.addEventListener('click', (event) => {
+            event.preventDefault();
+            const img = link.querySelector('img');
+            lightboxImage.src = img.src;
+            lightboxImage.alt = img.alt;
+            lightboxCaption.textContent = img.alt;
+            lightbox.showModal();
+        });
+    });
+    closeLightboxButton.addEventListener('click', () => {
+        lightbox.close();
+    });
+}
+lightbox.addEventListener('click', (event) => {
+    if (event.target === lightbox) {
+        lightbox.close();
+    }
+});
