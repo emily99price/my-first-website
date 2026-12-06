@@ -172,16 +172,24 @@ PROJECTS Page Specifics
 .portfolio-grid {
     display:grid;
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 20px;
+    align-items: start;
+    max-width: 1100px;
+    margin: 20px auto;
 } 
 .portfolio-card-1, .portfolio-card-2, .portfolio-card-3 {
     background-color: #76ba83;
     border: 5px solid black;
-    padding: 20px;
+    padding: 18px;
     text-align: center;
+}
+.portfolio-card-1 h4, .portfolio-card-2 h4, .portfolio-card-3 h4 {
+    margin-top: 0;
+    margin-bottom: 12px;
 }
 .portfolio-grid p {
     font-size: 18px;
+    margin-bottom: 0;
 }
 .portfolio-name-description p {
     font-size: 18px;
@@ -190,12 +198,14 @@ PROJECTS Page Specifics
     list-style: none;
     padding: 0;
     margin: 15px 0;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 12px;
 }
 .portfolio-list li {
    margin: 0;
+   flex: 0 1 calc((100% - 24px) / 3);
 }
 .portfolio-list a {
     display: block;
