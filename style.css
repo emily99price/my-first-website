@@ -216,7 +216,7 @@ PROJECTS Page Specifics
 }
 .lightbox {
     border: 3px solid black;
-    background-color: #fbfedb;
+    background-color: #76ba83;
     padding: 20px;
     max-width: 90vw;
     max-height: 90vh;
@@ -235,7 +235,8 @@ PROJECTS Page Specifics
 }
 .lightbox-close {
     display: block;
-    margin-left: auto;
+    margin-left: 0;
+    margin-right: auto;
     margin-bottom: 10px;
     background-color: #76ba83;
     color: black;
