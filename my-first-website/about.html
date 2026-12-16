@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-1">
+          <h1>Emily Price</h1>
+        </div>
+    </header>
+    <nav>
+        <button class="menu-toggle" aria-controls="nav-list" aria-expanded="false" aria-label="Toggle navigation">Menu</button> 
+        <ul id="nav-list" class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <div class="header-2">
+              <h2>About Me</h2>
+            </div>
+
+        <div class="contact-skills-row">
+            <div class="contact-info">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>emily99price@gmail.com</li>
+                    <li>(850)704-8919</li>
+                </ul>
+            </div>
+
+            <div class="skills">
+                <h4>My Skills</h4>
+                <ul>
+                    <li>HTML, CSS, JavaScript</li>
+                    <li>Customer Service</li>
+                    <li>Community Management and Moderation</li>
+                </ul>
+            </div>
+        </div>
+        
+        </section>
+    </main>
+      <div class="messages-container">
+                <h3>Submitted Messages</h3>
+                <p>Leave a message below to say hi! Anything you submit will pop up here!</p>
+                <ul id="submitted-messages" class="submitted-messages"></ul>
+      </div>
+        <section aria-labelledby="contact-heading">
+            <div class="header-2">
+              <h2>Contact Me</h2>
+            </div>
+            <h2 id="contact-heading">Send a Message</h2>
+            <p>Fields marked with <span aria-hidden="true">*</span><span class="sr-only">an asterisk</span> are required.</p>
+            <form id="contact-form" action="#" method="post" novalidate>
+                <fieldset>
+                    <legend>Your Contact Information</legend>
+                    <div class="Contact-Info">
+                        <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+                        <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required aria-required="true" aria-describedby="name-error">
+                        <span class="error-message" id="name-error" role="alert"></span>
+                    </div>
+
+                    <div class="Contact-Info">
+                        <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required aria-required="true" aria-describedby="email-error">
+                        <span class="error-message" id="email-error" role="alert"></span>
+                    </div>
+
+                    <div class="Contact-Info">
+                        <label for="display-name">Display Name (Optional)</label>
+                        <input type="text" id="display-name" name="display-name" placeholder="Leave blank to use Full Name">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Your Message</legend>
+                    <div class="Contact-Info">
+                        <label for="message">Message <span aria-hidden="true">*</span></label>
+                        <textarea id="message" name="message" placeholder="Enter your message here" rows="5" required aria-required="true" aria-describedby="message-error"></textarea>
+                        <span class="error-message" id="message-error" role="alert"></span>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Send Message</button>
+                <p id="form-status" class="status-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    <footer>
+        <p>&copy; 2026 Emily Price</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
