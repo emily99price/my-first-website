@@ -56,7 +56,7 @@ if (contactForm) {
         submittedMessagesList.appendChild(listItem);
     };
 
-    // Render saved messages on page load
+    // =================== Render saved messages on page load =========================
     savedMessages.forEach((msg) => renderMessage(msg));
 
     const validateField = (field) => {
